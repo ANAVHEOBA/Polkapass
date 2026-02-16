@@ -1,0 +1,14 @@
+[package]
+name = "pvm-layer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+p256 = { version = "0.13", features = ["ecdsa"] }
+webauthn-rs-proto = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+digest = "0.10"
+base64urlsafedata = "0.1"
+ciborium = "0.2"
